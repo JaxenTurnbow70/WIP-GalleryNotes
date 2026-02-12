@@ -1,0 +1,22 @@
+{
+	"name": "gallery-notes",
+	"version": "0.1.0",
+	"description": "Photo-native knowledge infrastructure for Obsidian",
+	"main": "main.js",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "node esbuild.config.mjs production"
+	},
+	"keywords": [],
+	"author": "Jaxen",
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^20.11.0",
+		"esbuild": "^0.20.0",
+		"obsidian": "latest",
+		"typescript": "^5.3.0"
+	},
+	"dependencies": {
+		"exifreader": "^4.14.0"
+	}
+}

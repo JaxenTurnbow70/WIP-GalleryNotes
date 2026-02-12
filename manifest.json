@@ -1,0 +1,9 @@
+{
+	"id": "gallery-notes",
+	"name": "Gallery Notes",
+	"version": "0.1.0",
+	"minAppVersion": "1.0.0",
+	"description": "Photo-native knowledge infrastructure. Photos automatically generate linked, searchable notes from image metadata.",
+	"author": "Jaxen",
+	"isDesktopOnly": false
+}
